@@ -1,0 +1,46 @@
+site_name: US Metro DSCR Index — Q2 2026
+site_description: >-
+  Open, citable, fully-modeled data study: Debt Service Coverage Ratio (DSCR) for the
+  50 largest US metropolitan rental markets, Q2 2026. Zero of fifty markets clear 1.00.
+site_url: https://theluckystrike.github.io/dscr-metro-index/
+repo_url: https://github.com/theluckystrike/dscr-metro-index
+repo_name: theluckystrike/dscr-metro-index
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - content.code.copy
+    - content.table.read
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark
+    - scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+markdown_extensions:
+  - admonition
+  - tables
+  - footnotes
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tilde
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/theluckystrike/dscr-metro-index
