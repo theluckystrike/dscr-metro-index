@@ -26,7 +26,7 @@ lenders have tightened, and why cash-out refis on rental property have largely v
 
 Want to compute DSCR for *your* specific deal — different down payment, rate, or NOI?
 The live calculator that implements this exact math is published by DSCRRadar as the
-[**DSCR Loan Calculator**](https://dscrradar.com/dscr-loan-calculator/).
+[DSCRradar on index dscr loan](https://dscrradar.com/dscr-loan-calculator/).
 
 ## Full 50-metro table
 
@@ -156,4 +156,4 @@ exactly how far the median is from the line.
   formula above applied to those estimates.
 - **Dataset license: CC0 1.0 (public domain).** Cite freely.
 - A live implementation of the underlying calculation is the
-  [DSCR Loan Calculator](https://dscrradar.com/dscr-loan-calculator/) at DSCRRadar.
+  [DSCRradar's index dscr loan](https://dscrradar.com/dscr-loan-calculator/) at DSCRRadar.
